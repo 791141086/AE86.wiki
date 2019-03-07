@@ -1,6 +1,6 @@
 Welcome to the AE86's wiki!
-# 安装包下载 请点击[这里](https://pan.baidu.com/s/1IzADnHqskDaMN9ojqiYrXw ) 
-提取码：upvl 
-## 安装教程:[点这里](https://mp.weixin.qq.com/s/3J_hoi0ugtxfswRBhI80aA)
-### 完！
-初到；谅解~
+# To download the installation package, click [here](https://pan.baidu.com/s/1IzADnHqskDaMN9ojqiYrXw ) 
+Extraction Code：upvl 
+## Installation Tutorials，click[here](https://mp.weixin.qq.com/s/3J_hoi0ugtxfswRBhI80aA)
+### ending！
+Newcomers, please understand.
